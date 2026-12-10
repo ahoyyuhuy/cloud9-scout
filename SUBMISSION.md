@@ -1,8 +1,11 @@
-# Devpost submission draft (do not submit without Andra's account/confirmation)
+# Devpost submission fields (Cloud9 x JetBrains)
+- Project name: Cloud9 Scout
 - Category: VALORANT Tactical Scouting, Utility Placement & Operator Profiler
 - Bonus: Best AI-Powered Workflow Story (docs/METHODOLOGY.md)
 - Tagline: Turn VOD review into utility coverage, Operator grades, and tendency reads.
-- Built with: vanilla JS ES modules, Canvas, node:test; JetBrains WebStorm workflow.
-- Demo: serve folder, http://localhost:4175 (deploy static host before submit)
-- Video: YouTube <3 min — script in docs/DEMO.md (record + upload = Andra's account)
-- Repo: publish this folder as a public GitHub repo with MIT license before submit.
+- Built with: vanilla JS ES modules, Canvas, node:test; JetBrains WebStorm workflow
+- Repo: https://github.com/ahoyyuhuy/cloud9-scout
+- Demo: https://ahoyyuhuy.github.io/cloud9-scout/
+- Video file: https://github.com/ahoyyuhuy/cloud9-scout/releases/download/demo-v1/cloud9-scout-demo.mp4
+- Video: upload MP4 above to YouTube public <3 min if Devpost requires YouTube
+- JetBrains proof: open project in WebStorm once on entrant machine, keep screenshot
