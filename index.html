@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud9 Scout — VALORANT Tactical Scouting & Operator Profiler</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>☁️ Cloud9 Scout</h1><p>VALORANT tactical scouting: utility placement coverage, Operator angle profiler, opponent tendency reads. Built for coaches — enter your own VOD counts, place utility on the abstract training board, export the report.</p>
+<p class="note">Demo data is synthetic and labelled. The board is an abstract training diagram, not a game map asset.</p></header>
+<main>
+<section class="card"><h2>1 · Utility placement</h2>
+<div class="tools" id="tools"></div>
+<canvas id="board" width="640" height="440"></canvas>
+<p><button id="clear">Clear placements</button> <span id="covOut"></span></p>
+<ul id="gaps"></ul></section>
+
+<section class="card"><h2>2 · Operator angle</h2>
+<label>Sightline (m) <input id="sight" type="number" value="48" min="0" max="90"></label>
+<label>Exposed from (positions) <input id="exposed" type="number" value="1" min="0" max="6"></label>
+<label><input id="escape" type="checkbox" checked> Escape route</label>
+<label><input id="off" type="checkbox" checked> Off-angle</label>
+<p id="opOut"></p></section>
+
+<section class="card"><h2>3 · Opponent tendencies <small>(rounds from your VOD review)</small></h2>
+<div id="rounds"></div>
+<p id="tenOut"></p></section>
+
+<section class="card"><h2>Scouting report</h2>
+<ul id="recs"></ul>
+<button id="export">Download report JSON</button>
+<button onclick="window.print()">Print / PDF</button></section>
+</main>
+<footer>Cloud9 x JetBrains hackathon entry concept · Developed with JetBrains WebStorm workflow (see README) · MIT</footer>
+<script type="module" src="app.js"></script></body></html>

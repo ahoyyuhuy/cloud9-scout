@@ -1,0 +1,2 @@
+{"name":"cloud9-scout","private":true,"type":"module","license":"MIT",
+ "scripts":{"serve":"python3 -m http.server 4175","test":"node --test test/scout.test.mjs"}}
